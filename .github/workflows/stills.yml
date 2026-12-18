@@ -24,7 +24,7 @@ jobs:
           sudo apt-get install -y -qq libasound2t64 || sudo apt-get install -y -qq libasound2 || true
       - run: npm ci
       - name: tipos
-        run: npx tsc --noEmit -p . 2>&1 | grep -i "confeitaria" | head -40 || true
+        run: npx tsc --noEmit -p . 2>&1 | grep -i "confeitaria\|nicho" | head -40 || true
       - name: fotos
         run: |
           mkdir -p out
