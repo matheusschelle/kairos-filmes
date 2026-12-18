@@ -1,126 +1,130 @@
 import type { Nicho } from "./config";
 
-// GERADO por serie/gerar.py a partir de serie/supermercado-oferta.json — editar o .json, não aqui.
+// GERADO por serie/gerar.py a partir de serie/roupas-estoque.json — editar o .json, não aqui.
 export const NICHO: Nicho = {
-  "produto": "mercado",
-  "cor": "#2e9e4f",
-  "corClara": "#9fd8ae",
+  "produto": "roupa",
+  "cor": "#e8604c",
+  "corClara": "#f6c0b4",
   "canal": {
     "cor": "#075e54"
   },
   "moto": "ENTREGA",
-  "amigo": "mercado",
+  "amigo": "loja",
   "lojaA": {
-    "letreiro": "MERCADINHO DA CIDA",
-    "placa": "OFERTAS",
-    "chat": "Mercadinho da Cida"
+    "letreiro": "MODA DA NEIDE",
+    "placa": "MODA",
+    "chat": "Moda da Neide"
   },
   "lojaB": {
-    "letreiro": "MERCADO DA LU",
-    "neon": "da Lu",
-    "chat": "Mercado da Lu"
+    "letreiro": "LOJA DA MARI",
+    "neon": "da Mari",
+    "chat": "Loja da Mari"
   },
   "nomes": {
-    "sonia": "CIDA",
-    "bia": "LU",
-    "paula": "RITA",
+    "sonia": "NEIDE",
+    "bia": "MARI",
+    "paula": "JÚLIA",
     "robo": "ROBÔ PRONTO",
     "ia": "IA KAIROS"
   },
   "chat": {
     "perg": [
-      "Oi! O frango tá",
-      "R$ 12,90 mesmo?",
-      "Vocês entregam?"
+      "Oi! O vestido azul",
+      "da vitrine",
+      "tem no M?"
     ],
     "robo": [
-      "Tá sim!",
-      "Entrega grátis!"
+      "Temos todos",
+      "os tamanhos!"
     ],
     "ia": [
-      "Tá sim, até",
-      "sábado! E acima",
-      "de R$ 100 a",
-      "entrega é grátis."
+      "O M acabou, mas",
+      "chega sexta! Quer",
+      "que eu separe um",
+      "e te avise?"
     ],
     "cliente2": [
-      "Então manda 2 kg",
-      "e o arroz!"
+      "Quero! Separa",
+      "pra mim!"
     ],
     "ia2": [
-      "Anotado! Seu",
-      "pedido já está",
-      "no painel da Lu."
+      "Separado! A Mari",
+      "te chama na",
+      "sexta."
     ]
   },
   "quadro": {
-    "titulo": "OFERTAS DE HOJE",
+    "titulo": "NOVIDADES",
     "itens": [
       [
-        "Frango (kg)",
-        "R$ 12,90"
+        "Vestido azul",
+        "R$ 129"
       ],
       [
-        "Arroz 5 kg",
-        "R$ 24,90"
+        "Blusa de linho",
+        "R$ 89"
       ],
       [
-        "Feijão 1 kg",
-        "R$ 7,49"
+        "Calça jeans",
+        "R$ 149"
       ],
       [
-        "Banana (kg)",
-        "R$ 4,99"
+        "Saia midi",
+        "R$ 99"
       ],
       [
-        "Café 500 g",
-        "R$ 15,90"
+        "Cropped",
+        "R$ 59"
       ]
     ]
   },
   "painel": {
-    "titulo": "Painel do Mercado",
+    "titulo": "Painel da Loja",
     "conversas": [
       [
-        "Rita",
-        "Frango R$ 12,90? Entrega?",
+        "Júlia",
+        "Vestido azul no M?",
         "#c7a5ff"
       ],
       [
-        "Marcos",
-        "Tem pão de queijo?",
+        "Bia",
+        "Tem a blusa no P?",
         "#ffb020"
       ],
       [
-        "Ana",
-        "Quero receber as ofertas",
+        "Lu",
+        "Vocês fazem troca?",
         "#00d4ff"
       ],
       [
-        "Rita",
-        "Pedido anotado pela IA",
+        "Júlia",
+        "Reserva feita pela IA",
         "#7ee081"
       ]
     ],
     "pedidos": [
       [
-        "Rita",
-        "Frango + arroz · entrega",
-        "#7ee081"
+        "Júlia",
+        "Vestido azul M · chega sexta",
+        "#ffb020"
       ],
       [
-        "Ana",
-        "Cesta da semana",
-        "#ffb020"
+        "Bia",
+        "Blusa de linho P · retira",
+        "#7ee081"
       ]
+    ],
+    "rotulos": [
+      "CONVERSAS",
+      "RESERVAS E PEDIDOS"
     ],
     "rodape": "● atendente IA ligada"
   },
-  "gancho": "O ROBÔ MANDOU A OFERTA VELHA",
-  "comentario": "Quero isso no meu mercado!",
+  "gancho": "O ROBÔ VENDEU O QUE NÃO TINHA",
+  "comentario": "Quero isso na minha loja!",
   "fim": {
-    "titulo": "Quer um robô desses vendendo no seu mercado?",
-    "extra": "NATAL: IMPLANTAÇÃO R$ 297 ATÉ 23/12",
+    "titulo": "Quer um robô desses vendendo na sua loja?",
+    "extra": "DEMONSTRAÇÃO GRÁTIS NO SEU NEGÓCIO",
     "sub": "Manda um oi no direct"
   }
 };

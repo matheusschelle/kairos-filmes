@@ -451,7 +451,7 @@ const painelTex = canvasTex(1024, 640, (g) => {
   g.fillStyle = "#141c34"; g.fillRect(0, 0, 1024, 86);
   g.fillStyle = "#e9ebf5"; g.font = FONT(40, 900); g.fillText("KAIROS", 30, 58);
   g.fillStyle = "#e44fd8"; g.font = FONT(30, 800); g.fillText(NICHO.painel.titulo, 210, 56);
-  g.fillStyle = "#7e98a4"; g.font = FONT(26, 800); g.fillText("CONVERSAS", 30, 140); g.fillText("PEDIDOS", 560, 140);
+  g.fillStyle = "#7e98a4"; g.font = FONT(26, 800); g.fillText(NICHO.painel.rotulos?.[0] ?? "CONVERSAS", 30, 140); g.fillText(NICHO.painel.rotulos?.[1] ?? "PEDIDOS", 560, 140);
   const card = (x: number, y: number, w: number, a: string, b: string, cor: string) => {
     g.fillStyle = "#16213a"; g.beginPath(); g.roundRect(x, y, w, 96, 16); g.fill();
     g.fillStyle = cor; g.beginPath(); g.arc(x + 40, y + 48, 22, 0, 7); g.fill();

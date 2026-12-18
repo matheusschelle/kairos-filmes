@@ -18,7 +18,7 @@ export type Nicho = {
   nomes: Record<string, string>; // rótulo de quem fala: dona A, dona B, cliente, robô, IA
   chat: { perg: string[]; robo: string[]; ia: string[]; cliente2: string[]; ia2: string[] };
   quadro: { titulo: string; itens: [string, string][] };
-  painel: { titulo: string; conversas: Card[]; pedidos: Card[]; rodape: string };
+  painel: { titulo: string; conversas: Card[]; pedidos: Card[]; rodape: string; rotulos?: [string, string] };
   gancho: string;
   comentario: string;
   fim: { titulo: string; extra: string; sub: string };
