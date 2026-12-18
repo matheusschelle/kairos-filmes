@@ -1,0 +1,52 @@
+{
+  "id": "supermercado-oferta",
+  "nicho": "supermercado",
+  "produto": "mercado",
+  "cor": "#2e9e4f",
+  "corClara": "#9fd8ae",
+  "canal": { "cor": "#075e54" },
+  "moto": "ENTREGA",
+  "amigo": "mercado",
+  "nomes": { "sonia": "CIDA", "bia": "LU", "paula": "RITA", "robo": "ROBÔ PRONTO", "ia": "IA KAIROS" },
+  "lojaA": { "letreiro": "MERCADINHO DA CIDA", "placa": "OFERTAS", "chat": "Mercadinho da Cida" },
+  "lojaB": { "letreiro": "MERCADO DA LU", "neon": "da Lu", "chat": "Mercado da Lu" },
+  "chat": {
+    "perg": ["Oi! O frango tá", "R$ 12,90 mesmo?", "Vocês entregam?"],
+    "robo": ["Tá sim!", "Entrega grátis!"],
+    "ia": ["Tá sim, até", "sábado! E acima", "de R$ 100 a", "entrega é grátis."],
+    "cliente2": ["Então manda 2 kg", "e o arroz!"],
+    "ia2": ["Anotado! Seu", "pedido já está", "no painel da Lu."]
+  },
+  "quadro": { "titulo": "OFERTAS DE HOJE", "itens": [["Frango (kg)", "R$ 12,90"], ["Arroz 5 kg", "R$ 24,90"], ["Feijão 1 kg", "R$ 7,49"], ["Banana (kg)", "R$ 4,99"], ["Café 500 g", "R$ 15,90"]] },
+  "painel": {
+    "titulo": "Painel do Mercado",
+    "conversas": [["Rita", "Frango R$ 12,90? Entrega?", "#c7a5ff"], ["Marcos", "Tem pão de queijo?", "#ffb020"], ["Ana", "Quero receber as ofertas", "#00d4ff"], ["Rita", "Pedido anotado pela IA", "#7ee081"]],
+    "pedidos": [["Rita", "Frango + arroz · entrega", "#7ee081"], ["Ana", "Cesta da semana", "#ffb020"]],
+    "rodape": "● atendente IA ligada"
+  },
+  "gancho": "O ROBÔ MANDOU A OFERTA VELHA",
+  "comentario": "Quero isso no meu mercado!",
+  "fim": { "titulo": "Quer um robô desses vendendo no seu mercado?", "extra": "NATAL: IMPLANTAÇÃO R$ 297 ATÉ 23/12", "sub": "Manda um oi no direct" },
+  "falas": [
+    "Sexta de manhã, dois mercados na mesma rua. E a oferta do frango acabou de sair.",
+    "Meu robô manda oferta pra todo mundo, Lu. Sozinho!",
+    "O meu manda a oferta que eu cadastrei hoje. Sem chute.",
+    "Oi! O frango tá doze e noventa mesmo? Vocês entregam?",
+    "Tá sim! Entrega grátis!",
+    "Só que aquela era a oferta da semana passada. E a Cida nem faz entrega.",
+    "Doze e noventa? Isso acabou, moça! E entrega a gente não faz!",
+    "Mas o robô de vocês me mandou hoje!",
+    "E o carrinho ficou no caixa.",
+    "No Mercado da Lu, a inteligência artificial só manda as ofertas que a Lu cadastra no dia, pra quem pediu pra receber.",
+    "Mudou o preço, eu mudo no celular. Ela já fala certo.",
+    "Oi! O frango tá doze e noventa mesmo? Vocês entregam?",
+    "Tá sim, até sábado! E acima de cem reais, a entrega no bairro é grátis.",
+    "Então manda dois quilos e o arroz!",
+    "Anotado! Seu pedido já está no painel da Lu, pronto pra sair.",
+    "Tá tudo aqui no painel. O pedido, o endereço e a conversa inteira.",
+    "Lu, meu robô mandou oferta velha e a cliente foi embora!",
+    "Robô pronto chuta. A minha IA fala só o que eu cadastrei.",
+    "Oferta certa, na hora certa, com entrega. Isso é IA sob medida."
+  ],
+  "legenda": ""
+}
