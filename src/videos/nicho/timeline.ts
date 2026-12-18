@@ -1,85 +1,79 @@
 // GERADO por gen_timeline.py a partir de props.json — não editar à mão.
-export const INTRO = 36, LEAD = 4, FIM = 81, STORY_END = 2963, TOTAL = 3044;
+export const INTRO = 36, LEAD = 4, FIM = 81, STORY_END = 2448, TOTAL = 2529;
 export type Linha = { id: string; cena: number; quem: string; texto: string; emocao: string; gesto: string; a: number; b: number; voz: number; audio: string; w: [string, number, number, number][] };
 export type Cena = { id: number; fundo: string; a: number; b: number };
-export const CENAS: Cena[] = [{"id": 1, "fundo": "rua", "a": 36, "b": 462}, {"id": 2, "fundo": "sala", "a": 462, "b": 909}, {"id": 3, "fundo": "lojaA", "a": 909, "b": 1305}, {"id": 4, "fundo": "lojaB", "a": 1305, "b": 1664}, {"id": 5, "fundo": "sala", "a": 1664, "b": 2304}, {"id": 6, "fundo": "lojaB", "a": 2304, "b": 2458}, {"id": 7, "fundo": "rua", "a": 2458, "b": 2963}];
+export const CENAS: Cena[] = [{"id": 1, "fundo": "rua", "a": 36, "b": 409}, {"id": 2, "fundo": "sala", "a": 409, "b": 703}, {"id": 3, "fundo": "lojaA", "a": 703, "b": 993}, {"id": 4, "fundo": "lojaB", "a": 993, "b": 1339}, {"id": 5, "fundo": "sala", "a": 1339, "b": 1853}, {"id": 6, "fundo": "lojaB", "a": 1853, "b": 2003}, {"id": 7, "fundo": "rua", "a": 2003, "b": 2448}];
 export const LINHAS: Linha[] = [
 {
 "id": "l01",
 "cena": 1,
 "quem": "narrador",
-"texto": "Sábado de manhã, dia de churrasco. Dois açougues na mesma rua.",
+"texto": "Dia de pagamento. Duas lojas de roupa na mesma rua.",
 "emocao": "",
 "gesto": "",
 "a": 36,
-"b": 179,
+"b": 162,
 "voz": 40,
-"audio": "filme/acougue-churrasco/narr-01.mp3",
+"audio": "filme/roupas-estoque/narr-01.mp3",
 "w": [
 [
-"Sábado",
+"Dia",
 40.0,
-16.2,
-0
-],
-[
-"de",
-56.2,
-4.2,
-0
-],
-[
-"manhã,",
-60.4,
-12.6,
-1
-],
-[
-"dia",
-76.6,
-10.2,
-0
-],
-[
-"de",
-86.8,
-5.4,
-0
-],
-[
-"churrasco.",
-92.2,
-18.6,
-1
-],
-[
-"Dois",
-116.2,
 7.8,
 0
 ],
 [
-"açougues",
-124.0,
-18.6,
-0
-],
-[
-"na",
-142.6,
+"de",
+47.8,
 4.2,
 0
 ],
 [
+"pagamento.",
+52.0,
+20.4,
+1
+],
+[
+"Duas",
+83.8,
+12.6,
+0
+],
+[
+"lojas",
+96.4,
+10.8,
+0
+],
+[
+"de",
+107.2,
+4.8,
+0
+],
+[
+"roupa",
+112.0,
+12.6,
+0
+],
+[
+"na",
+124.6,
+3.6,
+0
+],
+[
 "mesma",
-146.8,
-7.2,
+128.2,
+7.8,
 0
 ],
 [
 "rua.",
-154.0,
-10.2,
+136.0,
+11.4,
 1
 ]
 ]
@@ -88,66 +82,60 @@ export const LINHAS: Linha[] = [
 "id": "l02",
 "cena": 1,
 "quem": "sonia",
-"texto": "Meu robô atende sozinho, Jô. É só apertar número!",
+"texto": "Meu robô responde tudo, Mari. E vende sozinho!",
 "emocao": "",
 "gesto": "",
-"a": 179,
-"b": 333,
-"voz": 183,
-"audio": "filme/acougue-churrasco/l02.mp3",
+"a": 162,
+"b": 280,
+"voz": 166,
+"audio": "filme/roupas-estoque/l02.mp3",
 "w": [
 [
 "Meu",
-185.86,
-6.14,
+168.84,
+5.02,
 0
 ],
 [
 "robô",
-192.34,
-10.23,
+174.2,
+8.04,
 0
 ],
 [
-"atende",
-202.91,
-9.89,
+"responde",
+182.57,
+13.39,
+0
+],
+[
+"tudo",
+196.63,
+8.37,
+1
+],
+[
+"Mari",
+205.67,
+11.05,
+1
+],
+[
+"E",
+223.59,
+2.68,
+0
+],
+[
+"vende",
+226.6,
+8.37,
 0
 ],
 [
 "sozinho",
-213.14,
-15.0,
-1
-],
-[
-"Jô",
-234.61,
-8.52,
-1
-],
-[
-"É",
-266.52,
-4.09,
-0
-],
-[
-"só",
-270.95,
-6.82,
-0
-],
-[
-"apertar",
-278.11,
-13.29,
-0
-],
-[
-"número",
-291.75,
-12.61,
+235.31,
+16.41,
 1
 ]
 ]
@@ -156,72 +144,90 @@ export const LINHAS: Linha[] = [
 "id": "l03",
 "cena": 1,
 "quem": "bia",
-"texto": "O meu conversa igual gente. E já anota o pedido.",
+"texto": "O meu vende o que tem no estoque. E me avisa o resto.",
 "emocao": "",
 "gesto": "",
-"a": 333,
-"b": 452,
-"voz": 337,
-"audio": "filme/acougue-churrasco/l03.mp3",
+"a": 280,
+"b": 399,
+"voz": 284,
+"audio": "filme/roupas-estoque/l03.mp3",
 "w": [
 [
 "O",
-339.86,
-2.04,
+286.86,
+2.39,
 0
 ],
 [
 "meu",
-342.25,
-4.43,
+289.59,
+5.11,
 0
 ],
 [
-"conversa",
-347.02,
-14.32,
-0
-],
-[
-"igual",
-361.68,
-7.5,
-0
-],
-[
-"gente",
-369.52,
-13.64,
-1
-],
-[
-"E",
-390.18,
-2.04,
-0
-],
-[
-"já",
-392.57,
-4.43,
-0
-],
-[
-"anota",
-397.34,
-9.54,
+"vende",
+295.04,
+8.86,
 0
 ],
 [
 "o",
-407.23,
-1.02,
+304.25,
+0.68,
 0
 ],
 [
-"pedido",
-408.59,
+"que",
+305.27,
+3.07,
+0
+],
+[
+"tem",
+308.68,
+4.09,
+0
+],
+[
+"no",
+313.11,
+2.39,
+0
+],
+[
+"estoque",
+315.84,
 15.34,
+1
+],
+[
+"E",
+338.2,
+2.39,
+0
+],
+[
+"me",
+340.93,
+2.39,
+0
+],
+[
+"avisa",
+343.66,
+11.25,
+0
+],
+[
+"o",
+355.25,
+1.7,
+0
+],
+[
+"resto",
+357.29,
+12.95,
 1
 ]
 ]
@@ -230,84 +236,66 @@ export const LINHAS: Linha[] = [
 "id": "l04",
 "cena": 2,
 "quem": "paula",
-"texto": "Bom dia! Quero carne pra churrasco de dez pessoas. Vocês entregam hoje?",
+"texto": "Oi! Aquele vestido azul da vitrine tem no M?",
 "emocao": "",
 "gesto": "",
-"a": 462,
-"b": 630,
-"voz": 466,
-"audio": "filme/acougue-churrasco/l04.mp3",
+"a": 409,
+"b": 526,
+"voz": 413,
+"audio": "filme/roupas-estoque/l04.mp3",
 "w": [
 [
-"Bom",
-468.82,
-7.24,
-0
-],
-[
-"dia",
-476.38,
-11.18,
+"Oi",
+415.82,
+10.85,
 1
 ],
 [
-"Quero",
-494.29,
-6.25,
-0
-],
-[
-"carne",
-500.87,
-10.2,
-0
-],
-[
-"pra",
-511.39,
-4.28,
-0
-],
-[
-"churrasco",
-516.0,
-15.46,
-0
-],
-[
-"de",
-531.79,
-2.96,
-0
-],
-[
-"dez",
-535.08,
-6.91,
-0
-],
-[
-"pessoas",
-542.32,
-17.43,
-1
-],
-[
-"Vocês",
-566.66,
+"Aquele",
+434.05,
 8.88,
 0
 ],
 [
-"entregam",
-575.87,
-15.79,
+"vestido",
+443.26,
+11.51,
 0
 ],
 [
-"hoje",
-591.99,
-10.2,
+"azul",
+455.11,
+8.55,
+0
+],
+[
+"da",
+463.99,
+3.29,
+0
+],
+[
+"vitrine",
+467.6,
+13.82,
+0
+],
+[
+"tem",
+481.75,
+3.29,
+0
+],
+[
+"no",
+485.37,
+3.29,
+0
+],
+[
+"M",
+488.99,
+8.88,
 1
 ]
 ]
@@ -316,60 +304,36 @@ export const LINHAS: Linha[] = [
 "id": "l05",
 "cena": 2,
 "quem": "robo",
-"texto": "Digite um para horário. Digite dois para endereço.",
+"texto": "Temos todos os tamanhos!",
 "emocao": "",
 "gesto": "",
-"a": 630,
-"b": 754,
-"voz": 634,
-"audio": "filme/acougue-churrasco/l05.mp3",
+"a": 526,
+"b": 599,
+"voz": 530,
+"audio": "filme/roupas-estoque/l05.mp3",
 "w": [
 [
-"Digite",
-636.73,
-11.68,
-0
-],
-[
-"um",
-648.72,
-2.46,
-0
-],
-[
-"para",
-651.48,
-4.61,
-0
-],
-[
-"horário",
-656.4,
-10.14,
-1
-],
-[
-"Digite",
-687.48,
-13.22,
-0
-],
-[
-"dois",
-701.01,
+"Temos",
+532.73,
 8.61,
 0
 ],
 [
-"para",
-709.92,
+"todos",
+541.64,
+8.91,
+0
+],
+[
+"os",
+550.87,
 4.0,
 0
 ],
 [
-"endereço",
-714.22,
-13.22,
+"tamanhos",
+555.17,
+17.21,
 1
 ]
 ]
@@ -378,84 +342,66 @@ export const LINHAS: Linha[] = [
 "id": "l06",
 "cena": 2,
 "quem": "narrador",
-"texto": "A Carla apertou um, dois, três... e ninguém respondeu a pergunta dela.",
+"texto": "Só que o M tinha acabado na semana passada.",
 "emocao": "",
 "gesto": "",
-"a": 754,
-"b": 899,
-"voz": 758,
-"audio": "filme/acougue-churrasco/narr-02.mp3",
+"a": 599,
+"b": 693,
+"voz": 603,
+"audio": "filme/roupas-estoque/narr-02.mp3",
 "w": [
 [
-"A",
-758.0,
+"Só",
+603.0,
 5.4,
 0
 ],
 [
-"Carla",
-763.4,
-9.0,
+"que",
+608.4,
+6.0,
 0
 ],
 [
-"apertou",
-772.4,
-17.4,
-0
-],
-[
-"um,",
-789.8,
+"o",
+614.4,
 2.4,
-1
-],
-[
-"dois,",
-789.8,
-18.6,
-1
-],
-[
-"três...",
-816.8,
-7.8,
-1
-],
-[
-"e",
-824.6,
-11.4,
 0
 ],
 [
-"ninguém",
-836.0,
-6.6,
+"M",
+616.8,
+4.8,
 0
 ],
 [
-"respondeu",
-842.6,
+"tinha",
+621.6,
+8.4,
+0
+],
+[
+"acabado",
+630.0,
 18.6,
 0
 ],
 [
-"a",
-861.2,
-3.0,
+"na",
+648.6,
+4.2,
 0
 ],
 [
-"pergunta",
-864.2,
+"semana",
+652.8,
 9.6,
 0
 ],
 [
-"dela.",
-873.8,
-10.8,
+"passada.",
+662.4,
+19.2,
 1
 ]
 ]
@@ -464,72 +410,60 @@ export const LINHAS: Linha[] = [
 "id": "l07",
 "cena": 3,
 "quem": "sonia",
-"texto": "Entrega? Só ligando antes, moça! E a picanha já acabou!",
+"texto": "No M? Acabou, menina! Só sobrou o G!",
 "emocao": "",
 "gesto": "",
-"a": 909,
-"b": 1101,
-"voz": 913,
-"audio": "filme/acougue-churrasco/l07.mp3",
+"a": 703,
+"b": 822,
+"voz": 707,
+"audio": "filme/roupas-estoque/l07.mp3",
 "w": [
 [
-"Entrega",
-915.86,
-17.73,
+"No",
+709.84,
+5.69,
+0
+],
+[
+"M",
+715.87,
+8.7,
+1
+],
+[
+"Acabou",
+731.44,
+13.73,
+1
+],
+[
+"menina",
+745.84,
+13.39,
 1
 ],
 [
 "Só",
-956.98,
-7.5,
+766.26,
+7.03,
 0
 ],
 [
-"ligando",
-964.82,
-13.29,
+"sobrou",
+773.63,
+10.38,
 0
 ],
 [
-"antes",
-978.45,
-12.27,
-1
-],
-[
-"moça",
-995.5,
-13.29,
-1
-],
-[
-"E",
-1032.32,
-3.41,
+"o",
+784.34,
+1.34,
 0
 ],
 [
-"a",
-1036.07,
-2.39,
-0
-],
-[
-"picanha",
-1038.79,
-14.66,
-0
-],
-[
-"já",
-1053.79,
-5.79,
-0
-],
-[
-"acabou",
-1059.93,
-12.95,
+"G",
+786.02,
+8.04,
 1
 ]
 ]
@@ -538,66 +472,60 @@ export const LINHAS: Linha[] = [
 "id": "l08",
 "cena": 3,
 "quem": "paula",
-"texto": "Eu tentei! O robô só mandava eu apertar número!",
+"texto": "Mas o robô de vocês disse que tinha!",
 "emocao": "",
 "gesto": "",
-"a": 1101,
-"b": 1217,
-"voz": 1105,
-"audio": "filme/acougue-churrasco/l08.mp3",
+"a": 822,
+"b": 910,
+"voz": 826,
+"audio": "filme/roupas-estoque/l08.mp3",
 "w": [
 [
-"Eu",
-1107.82,
-3.95,
+"Mas",
+828.82,
+3.62,
 0
 ],
 [
-"tentei",
-1112.09,
-13.49,
-1
-],
-[
-"O",
-1132.3,
-2.96,
+"o",
+832.76,
+3.29,
 0
 ],
 [
 "robô",
-1135.59,
-8.55,
+836.38,
+9.21,
 0
 ],
 [
-"só",
-1144.47,
-4.6,
+"de",
+845.92,
+2.63,
 0
 ],
 [
-"mandava",
-1149.41,
-13.49,
-0
-],
-[
-"eu",
-1163.22,
-2.3,
-0
-],
-[
-"apertar",
-1165.86,
+"vocês",
+848.88,
 10.85,
 0
 ],
 [
-"número",
-1177.04,
-11.84,
+"disse",
+860.07,
+6.91,
+0
+],
+[
+"que",
+867.3,
+3.29,
+0
+],
+[
+"tinha",
+870.92,
+11.18,
 1
 ]
 ]
@@ -606,54 +534,54 @@ export const LINHAS: Linha[] = [
 "id": "l09",
 "cena": 3,
 "quem": "narrador",
-"texto": "E o churrasco saiu de outro lugar.",
+"texto": "E a Júlia saiu de mão vazia.",
 "emocao": "",
 "gesto": "",
-"a": 1217,
-"b": 1295,
-"voz": 1221,
-"audio": "filme/acougue-churrasco/narr-03.mp3",
+"a": 910,
+"b": 983,
+"voz": 914,
+"audio": "filme/roupas-estoque/narr-03.mp3",
 "w": [
 [
 "E",
-1221.0,
-6.0,
+914.0,
+5.4,
 0
 ],
 [
-"o",
-1227.0,
+"a",
+919.4,
 3.6,
 0
 ],
 [
-"churrasco",
-1230.6,
-19.2,
+"Júlia",
+923.0,
+9.6,
 0
 ],
 [
 "saiu",
-1249.8,
-14.4,
+932.6,
+15.0,
 0
 ],
 [
 "de",
-1264.2,
+947.6,
 4.2,
 0
 ],
 [
-"outro",
-1268.4,
-7.2,
+"mão",
+951.8,
+6.0,
 0
 ],
 [
-"lugar.",
-1275.6,
-10.2,
+"vazia.",
+957.8,
+18.6,
 1
 ]
 ]
@@ -662,138 +590,114 @@ export const LINHAS: Linha[] = [
 "id": "l10",
 "cena": 4,
 "quem": "narrador",
-"texto": "Na Casa de Carnes da Jô, a inteligência artificial conhece os cortes, os preços e a promoção que a Jô cadastrou.",
+"texto": "Na Loja da Mari, a inteligência artificial olha o estoque que a Mari cadastra antes de responder.",
 "emocao": "",
 "gesto": "",
-"a": 1305,
-"b": 1509,
-"voz": 1309,
-"audio": "filme/acougue-churrasco/narr-04.mp3",
+"a": 993,
+"b": 1182,
+"voz": 997,
+"audio": "filme/roupas-estoque/narr-04.mp3",
 "w": [
 [
 "Na",
-1309.0,
+997.0,
 5.4,
 0
 ],
 [
-"Casa",
-1314.4,
-7.8,
-0
-],
-[
-"de",
-1322.2,
-5.4,
-0
-],
-[
-"Carnes",
-1327.6,
-9.6,
+"Loja",
+1002.4,
+10.8,
 0
 ],
 [
 "da",
-1337.2,
-4.8,
+1013.2,
+4.2,
 0
 ],
 [
-"Jô,",
-1342.0,
-9.6,
+"Mari,",
+1017.4,
+10.2,
 1
 ],
 [
 "a",
-1358.2,
+1037.8,
 1.8,
 0
 ],
 [
 "inteligência",
-1360.0,
-14.4,
+1039.6,
+19.2,
 0
 ],
 [
 "artificial",
-1374.4,
-17.4,
+1058.8,
+16.2,
 0
 ],
 [
-"conhece",
-1391.8,
-12.6,
-0
-],
-[
-"os",
-1404.4,
-3.6,
-0
-],
-[
-"cortes,",
-1408.0,
-15.6,
-1
-],
-[
-"os",
-1428.4,
-1.5,
-0
-],
-[
-"preços",
-1429.6,
-13.2,
-0
-],
-[
-"e",
-1442.8,
-4.2,
-0
-],
-[
-"a",
-1447.0,
-1.5,
-0
-],
-[
-"promoção",
-1447.6,
+"olha",
+1075.0,
 15.0,
 0
 ],
 [
-"que",
-1462.6,
-4.2,
-0
-],
-[
-"a",
-1466.8,
+"o",
+1090.0,
 2.4,
 0
 ],
 [
-"Jô",
-1469.2,
+"estoque",
+1092.4,
+15.6,
+0
+],
+[
+"que",
+1108.0,
 4.8,
 0
 ],
 [
-"cadastrou.",
-1474.0,
-16.2,
+"a",
+1112.8,
+2.4,
+0
+],
+[
+"Mari",
+1115.2,
+6.6,
+0
+],
+[
+"cadastra",
+1121.8,
+19.2,
+0
+],
+[
+"antes",
+1141.0,
+7.2,
+0
+],
+[
+"de",
+1148.2,
+4.2,
+0
+],
+[
+"responder.",
+1152.4,
+7.8,
 1
 ]
 ]
@@ -802,78 +706,78 @@ export const LINHAS: Linha[] = [
 "id": "l11",
 "cena": 4,
 "quem": "bia",
-"texto": "Cliente pergunta, ela responde. E o pedido já sai pra entrega.",
+"texto": "Vendeu, eu tiro do estoque. Chegou peça, ela avisa quem pediu.",
 "emocao": "",
 "gesto": "",
-"a": 1509,
-"b": 1654,
-"voz": 1513,
-"audio": "filme/acougue-churrasco/l11.mp3",
+"a": 1182,
+"b": 1329,
+"voz": 1186,
+"audio": "filme/roupas-estoque/l11.mp3",
 "w": [
 [
-"Cliente",
-1515.86,
-11.25,
-0
-],
-[
-"pergunta",
-1527.45,
-16.7,
+"Vendeu",
+1188.86,
+14.66,
 1
 ],
 [
-"ela",
-1547.57,
-5.11,
+"eu",
+1205.57,
+2.73,
 0
 ],
 [
-"responde",
-1553.02,
-18.07,
-1
+"tiro",
+1208.64,
+7.16,
+0
 ],
 [
-"E",
-1578.11,
+"do",
+1216.14,
 2.04,
 0
 ],
 [
-"o",
-1580.5,
-1.36,
+"estoque",
+1218.52,
+15.68,
+1
+],
+[
+"Chegou",
+1241.23,
+10.57,
 0
 ],
 [
-"pedido",
-1582.2,
+"peça",
+1252.14,
+12.61,
+1
+],
+[
+"ela",
+1270.2,
+3.75,
+0
+],
+[
+"avisa",
+1274.29,
+8.86,
+0
+],
+[
+"quem",
+1283.5,
+4.43,
+0
+],
+[
+"pediu",
+1288.27,
 12.95,
-0
-],
-[
-"já",
-1595.5,
-3.41,
-0
-],
-[
-"sai",
-1599.25,
-6.82,
-0
-],
-[
-"pra",
-1606.41,
-3.41,
-0
-],
-[
-"entrega",
-1610.16,
-15.34,
 1
 ]
 ]
@@ -882,84 +786,66 @@ export const LINHAS: Linha[] = [
 "id": "l12",
 "cena": 5,
 "quem": "paula",
-"texto": "Bom dia! Quero carne pra churrasco de dez pessoas. Vocês entregam hoje?",
+"texto": "Oi! Aquele vestido azul da vitrine tem no M?",
 "emocao": "",
 "gesto": "",
-"a": 1664,
-"b": 1832,
-"voz": 1668,
-"audio": "filme/acougue-churrasco/l12.mp3",
+"a": 1339,
+"b": 1456,
+"voz": 1343,
+"audio": "filme/roupas-estoque/l12.mp3",
 "w": [
 [
-"Bom",
-1670.82,
-7.24,
-0
-],
-[
-"dia",
-1678.38,
-11.18,
+"Oi",
+1345.82,
+10.85,
 1
 ],
 [
-"Quero",
-1696.29,
-6.25,
-0
-],
-[
-"carne",
-1702.87,
-10.2,
-0
-],
-[
-"pra",
-1713.39,
-4.28,
-0
-],
-[
-"churrasco",
-1718.0,
-15.46,
-0
-],
-[
-"de",
-1733.79,
-2.96,
-0
-],
-[
-"dez",
-1737.08,
-6.91,
-0
-],
-[
-"pessoas",
-1744.32,
-17.43,
-1
-],
-[
-"Vocês",
-1768.66,
+"Aquele",
+1364.05,
 8.88,
 0
 ],
 [
-"entregam",
-1777.87,
-15.79,
+"vestido",
+1373.26,
+11.51,
 0
 ],
 [
-"hoje",
-1793.99,
-10.2,
+"azul",
+1385.11,
+8.55,
+0
+],
+[
+"da",
+1393.99,
+3.29,
+0
+],
+[
+"vitrine",
+1397.6,
+13.82,
+0
+],
+[
+"tem",
+1411.75,
+3.29,
+0
+],
+[
+"no",
+1415.37,
+3.29,
+0
+],
+[
+"M",
+1418.99,
+8.88,
 1
 ]
 ]
@@ -968,132 +854,108 @@ export const LINHAS: Linha[] = [
 "id": "l13",
 "cena": 5,
 "quem": "ia",
-"texto": "Entregamos sim! A picanha tá na oferta de sábado, e acima de cento e cinquenta reais o frete é grátis.",
+"texto": "O M acabou, mas chega sexta! Quer que eu separe um pra você e te avise?",
 "emocao": "",
 "gesto": "",
-"a": 1832,
-"b": 2041,
-"voz": 1836,
-"audio": "filme/acougue-churrasco/l13.mp3",
+"a": 1456,
+"b": 1609,
+"voz": 1460,
+"audio": "filme/roupas-estoque/l13.mp3",
 "w": [
 [
-"Entregamos",
-1838.89,
-15.62,
+"O",
+1462.89,
+4.51,
 0
 ],
 [
-"sim",
-1854.86,
-8.33,
+"M",
+1467.75,
+4.17,
+0
+],
+[
+"acabou",
+1472.26,
+12.85,
 1
 ],
 [
-"A",
-1870.37,
-2.43,
+"mas",
+1486.15,
+5.21,
 0
 ],
 [
-"picanha",
-1873.15,
-11.8,
+"chega",
+1491.71,
+7.29,
 0
 ],
 [
-"tá",
-1885.31,
-3.47,
-0
-],
-[
-"na",
-1889.12,
-2.43,
-0
-],
-[
-"oferta",
-1891.9,
-11.11,
-0
-],
-[
-"de",
-1903.36,
-2.43,
-0
-],
-[
-"sábado",
-1906.14,
-15.62,
+"sexta",
+1499.35,
+13.89,
 1
 ],
 [
-"e",
-1928.36,
-2.43,
+"Quer",
+1520.42,
+5.21,
 0
 ],
 [
-"acima",
-1931.14,
-10.42,
+"que",
+1525.97,
+2.08,
 0
 ],
 [
-"de",
-1941.9,
-2.78,
+"eu",
+1528.4,
+1.74,
 0
 ],
 [
-"cento",
-1945.03,
-9.38,
+"separe",
+1530.49,
+12.85,
 0
 ],
 [
-"e",
-1954.75,
-0.69,
+"um",
+1543.68,
+2.08,
 0
 ],
 [
-"cinquenta",
-1955.79,
-12.5,
+"pra",
+1546.11,
+4.17,
 0
 ],
 [
-"reais",
-1968.64,
+"você",
+1550.62,
 9.03,
 0
 ],
 [
-"o",
-1978.01,
-3.12,
+"e",
+1560.0,
+1.74,
 0
 ],
 [
-"frete",
-1981.49,
-11.11,
+"te",
+1562.08,
+2.78,
 0
 ],
 [
-"é",
-1993.64,
-1.39,
-0
-],
-[
-"grátis",
-1995.38,
-16.67,
+"avise",
+1565.21,
+14.24,
 1
 ]
 ]
@@ -1102,42 +964,36 @@ export const LINHAS: Linha[] = [
 "id": "l14",
 "cena": 5,
 "quem": "paula",
-"texto": "Então manda picanha e linguiça!",
+"texto": "Quero! Separa pra mim!",
 "emocao": "",
 "gesto": "",
-"a": 2041,
-"b": 2121,
-"voz": 2045,
-"audio": "filme/acougue-churrasco/l14.mp3",
+"a": 1609,
+"b": 1687,
+"voz": 1613,
+"audio": "filme/roupas-estoque/l14.mp3",
 "w": [
 [
-"Então",
-2047.82,
-8.22,
+"Quero",
+1615.82,
+10.2,
+1
+],
+[
+"Separa",
+1633.07,
+13.82,
 0
 ],
 [
-"manda",
-2056.37,
-6.25,
+"pra",
+1647.21,
+4.28,
 0
 ],
 [
-"picanha",
-2062.95,
-12.5,
-0
-],
-[
-"e",
-2075.78,
-0.66,
-0
-],
-[
-"linguiça",
-2076.76,
-16.78,
+"mim",
+1651.82,
+7.89,
 1
 ]
 ]
@@ -1146,108 +1002,96 @@ export const LINHAS: Linha[] = [
 "id": "l15",
 "cena": 5,
 "quem": "ia",
-"texto": "Anotado! Seu pedido já está no painel da Jô e sai pra entrega até o meio-dia.",
+"texto": "Separado! A Mari já vê sua reserva no painel e te chama na sexta.",
 "emocao": "",
 "gesto": "",
-"a": 2121,
-"b": 2294,
-"voz": 2125,
-"audio": "filme/acougue-churrasco/l15.mp3",
+"a": 1687,
+"b": 1843,
+"voz": 1691,
+"audio": "filme/roupas-estoque/l15.mp3",
 "w": [
 [
-"Anotado",
-2127.89,
-18.75,
+"Separado",
+1693.89,
+22.57,
 1
 ],
 [
-"Seu",
-2153.82,
+"A",
+1723.64,
+2.78,
+0
+],
+[
+"Mari",
+1726.76,
 6.95,
 0
 ],
 [
-"pedido",
-2161.11,
-12.85,
-0
-],
-[
 "já",
-2174.3,
-3.12,
+1734.05,
+4.51,
 0
 ],
 [
-"está",
-2177.78,
-6.25,
-0
-],
-[
-"no",
-2184.37,
-3.12,
-0
-],
-[
-"painel",
-2187.85,
-9.72,
-0
-],
-[
-"da",
-2197.92,
+"vê",
+1738.92,
 4.17,
 0
 ],
 [
-"Jô",
-2202.43,
-7.64,
+"sua",
+1743.43,
+6.25,
+0
+],
+[
+"reserva",
+1750.03,
+13.89,
+0
+],
+[
+"no",
+1764.26,
+2.78,
+0
+],
+[
+"painel",
+1767.39,
+14.58,
 0
 ],
 [
 "e",
-2210.76,
-2.08,
+1782.67,
+1.39,
 0
 ],
 [
-"sai",
-2213.19,
-8.33,
-0
-],
-[
-"pra",
-2221.87,
+"te",
+1784.4,
 3.12,
 0
 ],
 [
-"entrega",
-2225.35,
+"chama",
+1787.87,
+9.03,
+0
+],
+[
+"na",
+1797.25,
+3.12,
+0
+],
+[
+"sexta",
+1800.72,
 13.54,
-0
-],
-[
-"até",
-2239.93,
-5.21,
-0
-],
-[
-"o",
-2245.49,
-1.04,
-0
-],
-[
-"meio-dia",
-2246.88,
-18.4,
 1
 ]
 ]
@@ -1256,96 +1100,96 @@ export const LINHAS: Linha[] = [
 "id": "l16",
 "cena": 6,
 "quem": "bia",
-"texto": "Tá tudo aqui no painel. Os cortes, o endereço e a hora da entrega.",
+"texto": "Tá tudo aqui no painel. A reserva, o tamanho e o dia que chega.",
 "emocao": "",
 "gesto": "",
-"a": 2304,
-"b": 2448,
-"voz": 2308,
-"audio": "filme/acougue-churrasco/l16.mp3",
+"a": 1853,
+"b": 1993,
+"voz": 1857,
+"audio": "filme/roupas-estoque/l16.mp3",
 "w": [
 [
 "Tá",
-2310.86,
+1859.86,
 3.75,
 0
 ],
 [
 "tudo",
-2317.0,
+1866.0,
 5.79,
 0
 ],
 [
 "aqui",
-2323.14,
+1872.14,
 5.45,
 0
 ],
 [
 "no",
-2328.93,
+1877.93,
 2.73,
 0
 ],
 [
 "painel",
-2332.0,
+1881.0,
 13.64,
 1
 ],
 [
-"Os",
-2352.66,
-4.77,
+"A",
+1901.66,
+2.39,
 0
 ],
 [
-"cortes",
-2357.77,
-14.32,
+"reserva",
+1904.39,
+16.02,
 1
 ],
 [
 "o",
-2373.11,
+1922.11,
 1.7,
 0
 ],
 [
-"endereço",
-2375.16,
-14.66,
+"tamanho",
+1924.16,
+13.64,
 0
 ],
 [
 "e",
-2390.16,
+1938.48,
+1.36,
+0
+],
+[
+"o",
+1940.18,
 1.7,
 0
 ],
 [
-"a",
-2392.2,
-2.39,
+"dia",
+1942.23,
+7.16,
 0
 ],
 [
-"hora",
-2394.93,
-6.14,
+"que",
+1949.73,
+2.73,
 0
 ],
 [
-"da",
-2401.41,
-2.39,
-0
-],
-[
-"entrega",
-2404.14,
-15.34,
+"chega",
+1952.79,
+12.27,
 1
 ]
 ]
@@ -1354,84 +1198,72 @@ export const LINHAS: Linha[] = [
 "id": "l17",
 "cena": 7,
 "quem": "sonia",
-"texto": "Jô, a cliente foi embora por causa do meu robô de número!",
+"texto": "Mari, meu robô prometeu um vestido que eu não tinha!",
 "emocao": "",
 "gesto": "",
-"a": 2458,
-"b": 2589,
-"voz": 2462,
-"audio": "filme/acougue-churrasco/l17.mp3",
+"a": 2003,
+"b": 2109,
+"voz": 2007,
+"audio": "filme/roupas-estoque/l17.mp3",
 "w": [
 [
-"Jô",
-2464.86,
-8.52,
+"Mari",
+2009.84,
+10.38,
 1
 ],
 [
-"a",
-2481.57,
-2.04,
-0
-],
-[
-"cliente",
-2483.95,
-12.95,
-0
-],
-[
-"foi",
-2497.25,
-4.43,
-0
-],
-[
-"embora",
-2502.02,
-11.59,
-0
-],
-[
-"por",
-2513.95,
-4.43,
-0
-],
-[
-"causa",
-2518.73,
-9.54,
-0
-],
-[
-"do",
-2528.61,
-2.73,
-0
-],
-[
 "meu",
-2531.68,
-4.43,
+2021.56,
+3.35,
 0
 ],
 [
 "robô",
-2536.45,
-9.54,
+2025.24,
+7.37,
 0
 ],
 [
-"de",
-2546.34,
-3.07,
+"prometeu",
+2032.94,
+11.72,
 0
 ],
 [
-"número",
-2549.75,
-10.57,
+"um",
+2044.99,
+2.34,
+0
+],
+[
+"vestido",
+2047.67,
+12.39,
+0
+],
+[
+"que",
+2060.4,
+1.67,
+0
+],
+[
+"eu",
+2062.41,
+2.01,
+0
+],
+[
+"não",
+2064.75,
+4.69,
+0
+],
+[
+"tinha",
+2069.77,
+11.38,
 1
 ]
 ]
@@ -1440,102 +1272,84 @@ export const LINHAS: Linha[] = [
 "id": "l18",
 "cena": 7,
 "quem": "bia",
-"texto": "Robô de apertar número não vende carne. A minha IA conversa e fecha o pedido.",
+"texto": "Robô pronto fala sim pra tudo. A minha IA olha o estoque.",
 "emocao": "",
 "gesto": "",
-"a": 2589,
-"b": 2782,
-"voz": 2593,
-"audio": "filme/acougue-churrasco/l18.mp3",
+"a": 2109,
+"b": 2272,
+"voz": 2113,
+"audio": "filme/roupas-estoque/l18.mp3",
 "w": [
 [
 "Robô",
-2595.86,
+2115.86,
 9.2,
 0
 ],
 [
-"de",
-2605.41,
-2.39,
-0
-],
-[
-"apertar",
-2608.14,
-11.93,
-0
-],
-[
-"número",
-2620.41,
+"pronto",
+2125.41,
 9.89,
 0
 ],
 [
-"não",
-2630.64,
-6.14,
+"fala",
+2135.64,
+7.5,
 0
 ],
 [
-"vende",
-2637.11,
-7.84,
+"sim",
+2143.48,
+6.48,
 0
 ],
 [
-"carne",
-2645.29,
-12.61,
+"pra",
+2150.29,
+4.77,
+0
+],
+[
+"tudo",
+2156.77,
+9.89,
 1
 ],
 [
 "A",
-2664.93,
+2173.68,
 3.07,
 0
 ],
 [
 "minha",
-2668.34,
-4.77,
+2177.09,
+5.11,
 0
 ],
 [
 "IA",
-2673.45,
-34.09,
+2182.54,
+36.48,
 0
 ],
 [
-"conversa",
-2707.89,
-17.04,
-0
-],
-[
-"e",
-2725.27,
-1.7,
-0
-],
-[
-"fecha",
-2727.32,
-9.54,
+"olha",
+2219.36,
+6.82,
 0
 ],
 [
 "o",
-2737.2,
-0.68,
+2226.52,
+1.02,
 0
 ],
 [
-"pedido",
-2738.23,
-15.0,
+"estoque",
+2227.89,
+15.68,
 1
 ]
 ]
@@ -1544,84 +1358,78 @@ export const LINHAS: Linha[] = [
 "id": "l19",
 "cena": 7,
 "quem": "narrador",
-"texto": "Promoção, pedido e entrega, tudo no WhatsApp. Isso é IA sob medida.",
+"texto": "Estoque certo, cliente avisada, venda feita. Isso é IA sob medida.",
 "emocao": "",
 "gesto": "",
-"a": 2782,
-"b": 2953,
-"voz": 2786,
-"audio": "filme/acougue-churrasco/narr-05.mp3",
+"a": 2272,
+"b": 2438,
+"voz": 2276,
+"audio": "filme/roupas-estoque/narr-05.mp3",
 "w": [
 [
-"Promoção,",
-2786.0,
-21.0,
+"Estoque",
+2276.0,
+11.4,
+0
+],
+[
+"certo,",
+2287.4,
+10.8,
 1
 ],
 [
-"pedido",
-2813.6,
-15.0,
+"cliente",
+2310.8,
+13.2,
 0
 ],
 [
-"e",
-2828.6,
-3.0,
-0
-],
-[
-"entrega,",
-2831.6,
-25.8,
+"avisada,",
+2324.0,
+16.8,
 1
 ],
 [
-"tudo",
-2857.4,
-5.4,
-0
-],
-[
-"no",
-2862.8,
+"venda",
+2348.0,
 6.6,
 0
 ],
 [
-"WhatsApp.",
-2869.4,
-18.0,
+"feita.",
+2354.6,
+15.6,
 1
 ],
 [
 "Isso",
-2898.2,
+2382.8,
 9.0,
 0
 ],
 [
 "é",
-2915.6,
-1.5,
+2400.2,
+2.4,
 0
 ],
 [
 "IA",
-2916.2,
+2402.6,
 2.4,
 0
 ],
 [
 "sob",
-2916.2,
-7.2,
+2402.6,
+6.0,
 0
 ],
 [
 "medida.",
-2923.4,
-9.6,
+2408.6,
+10.2,
 1
 ]
 ]

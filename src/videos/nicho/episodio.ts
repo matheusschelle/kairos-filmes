@@ -1,136 +1,130 @@
 import type { Nicho } from "./config";
 
-// GERADO por serie/gerar.py a partir de serie/acougue-churrasco.json — editar o .json, não aqui.
+// GERADO por serie/gerar.py a partir de serie/roupas-estoque.json — editar o .json, não aqui.
 export const NICHO: Nicho = {
-  "produto": "carne",
-  "cor": "#b8322e",
-  "corClara": "#f0b0a8",
+  "produto": "roupa",
+  "cor": "#e8604c",
+  "corClara": "#f6c0b4",
   "canal": {
     "cor": "#075e54"
   },
   "moto": "ENTREGA",
-  "amigo": "açougue",
+  "amigo": "loja",
   "lojaA": {
-    "letreiro": "AÇOUGUE DO TONHO",
-    "placa": "CARNES",
-    "chat": "Açougue do Tonho"
+    "letreiro": "MODA DA NEIDE",
+    "placa": "MODA",
+    "chat": "Moda da Neide"
   },
   "lojaB": {
-    "letreiro": "CASA DE CARNES DA JÔ",
-    "neon": "da Jô",
-    "chat": "Carnes da Jô"
+    "letreiro": "LOJA DA MARI",
+    "neon": "da Mari",
+    "chat": "Loja da Mari"
   },
   "nomes": {
-    "sonia": "TONHO",
-    "bia": "JÔ",
-    "paula": "CARLA",
+    "sonia": "NEIDE",
+    "bia": "MARI",
+    "paula": "JÚLIA",
     "robo": "ROBÔ PRONTO",
     "ia": "IA KAIROS"
   },
   "chat": {
     "perg": [
-      "Bom dia! Carne",
-      "pra churrasco de",
-      "10 pessoas. Vocês",
-      "entregam hoje?"
+      "Oi! O vestido azul",
+      "da vitrine",
+      "tem no M?"
     ],
     "robo": [
-      "Digite 1: horário",
-      "Digite 2: endereço"
+      "Temos todos",
+      "os tamanhos!"
     ],
     "ia": [
-      "Entregamos sim!",
-      "Picanha em oferta",
-      "e acima de R$ 150",
-      "o frete é grátis!"
+      "O M acabou, mas",
+      "chega sexta! Quer",
+      "que eu separe um",
+      "e te avise?"
     ],
     "cliente2": [
-      "Manda picanha",
-      "e linguiça!"
+      "Quero! Separa",
+      "pra mim!"
     ],
     "ia2": [
-      "Anotado! Sai pra",
-      "entrega até",
-      "o meio-dia."
+      "Separado! A Mari",
+      "te chama na",
+      "sexta."
     ]
   },
   "quadro": {
-    "titulo": "OFERTA DO SÁBADO",
+    "titulo": "NOVIDADES",
     "itens": [
       [
-        "Picanha (kg)",
-        "R$ 69,90"
+        "Vestido azul",
+        "R$ 129"
       ],
       [
-        "Fraldinha (kg)",
-        "R$ 42,90"
+        "Blusa de linho",
+        "R$ 89"
       ],
       [
-        "Linguiça (kg)",
-        "R$ 24,90"
+        "Calça jeans",
+        "R$ 149"
       ],
       [
-        "Costela (kg)",
-        "R$ 29,90"
+        "Saia midi",
+        "R$ 99"
       ],
       [
-        "Frango (kg)",
-        "R$ 13,90"
+        "Cropped",
+        "R$ 59"
       ]
     ]
   },
   "painel": {
-    "titulo": "Painel do Açougue",
+    "titulo": "Painel da Loja",
     "conversas": [
       [
-        "Carla",
-        "Churrasco p/ 10, entrega?",
+        "Júlia",
+        "Vestido azul no M?",
         "#c7a5ff"
       ],
       [
-        "Beto",
-        "Tem cupim hoje?",
+        "Bia",
+        "Tem a blusa no P?",
         "#ffb020"
       ],
       [
-        "Lia",
-        "Abre domingo?",
+        "Lu",
+        "Vocês fazem troca?",
         "#00d4ff"
       ],
       [
-        "Carla",
-        "Pedido anotado pela IA",
+        "Júlia",
+        "Reserva feita pela IA",
         "#7ee081"
       ]
     ],
     "pedidos": [
       [
-        "Carla",
-        "Picanha + linguiça · entrega",
-        "#7ee081"
+        "Júlia",
+        "Vestido azul M · chega sexta",
+        "#ffb020"
       ],
       [
-        "Beto",
-        "2 kg de cupim · retira",
-        "#ffb020"
+        "Bia",
+        "Blusa de linho P · retira",
+        "#7ee081"
       ]
+    ],
+    "rotulos": [
+      "CONVERSAS",
+      "RESERVAS E PEDIDOS"
     ],
     "rodape": "● atendente IA ligada"
   },
-  "gancho": "O ROBÔ DE APERTAR NÚMERO",
-  "comentario": "Quero isso no meu açougue!",
+  "gancho": "O ROBÔ VENDEU O QUE NÃO TINHA",
+  "comentario": "Quero isso na minha loja!",
   "fim": {
-    "titulo": "Quer um robô desses vendendo carne no seu açougue?",
-    "extra": "NATAL: IMPLANTAÇÃO R$ 297 ATÉ 23/12",
+    "titulo": "Quer um robô desses vendendo na sua loja?",
+    "extra": "DEMONSTRAÇÃO GRÁTIS NO SEU NEGÓCIO",
     "sub": "Manda um oi no direct"
-  },
-  "looks": {
-    "sonia": {
-      "shirt": "#7a3a2a",
-      "hat": "hair",
-      "hair": "#3a2a20",
-      "skin": "#d9a27a",
-      "apron": "#f4f4f0"
-    }
   }
 };
