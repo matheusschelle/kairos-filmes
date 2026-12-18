@@ -1,126 +1,136 @@
 import type { Nicho } from "./config";
 
-// GERADO por serie/gerar.py a partir de serie/supermercado-oferta.json — editar o .json, não aqui.
+// GERADO por serie/gerar.py a partir de serie/acougue-churrasco.json — editar o .json, não aqui.
 export const NICHO: Nicho = {
-  "produto": "mercado",
-  "cor": "#2e9e4f",
-  "corClara": "#9fd8ae",
+  "produto": "carne",
+  "cor": "#b8322e",
+  "corClara": "#f0b0a8",
   "canal": {
     "cor": "#075e54"
   },
   "moto": "ENTREGA",
-  "amigo": "mercado",
+  "amigo": "açougue",
   "lojaA": {
-    "letreiro": "MERCADINHO DA CIDA",
-    "placa": "OFERTAS",
-    "chat": "Mercadinho da Cida"
+    "letreiro": "AÇOUGUE DO TONHO",
+    "placa": "CARNES",
+    "chat": "Açougue do Tonho"
   },
   "lojaB": {
-    "letreiro": "MERCADO DA LU",
-    "neon": "da Lu",
-    "chat": "Mercado da Lu"
+    "letreiro": "CASA DE CARNES DA JÔ",
+    "neon": "da Jô",
+    "chat": "Carnes da Jô"
   },
   "nomes": {
-    "sonia": "CIDA",
-    "bia": "LU",
-    "paula": "RITA",
+    "sonia": "TONHO",
+    "bia": "JÔ",
+    "paula": "CARLA",
     "robo": "ROBÔ PRONTO",
     "ia": "IA KAIROS"
   },
   "chat": {
     "perg": [
-      "Oi! O frango tá",
-      "R$ 12,90 mesmo?",
-      "Vocês entregam?"
+      "Bom dia! Carne",
+      "pra churrasco de",
+      "10 pessoas. Vocês",
+      "entregam hoje?"
     ],
     "robo": [
-      "Tá sim!",
-      "Entrega grátis!"
+      "Digite 1: horário",
+      "Digite 2: endereço"
     ],
     "ia": [
-      "Tá sim, até",
-      "sábado! E acima",
-      "de R$ 100 a",
-      "entrega é grátis."
+      "Entregamos sim!",
+      "Picanha em oferta",
+      "e acima de R$ 150",
+      "o frete é grátis!"
     ],
     "cliente2": [
-      "Então manda 2 kg",
-      "e o arroz!"
+      "Manda picanha",
+      "e linguiça!"
     ],
     "ia2": [
-      "Anotado! Seu",
-      "pedido já está",
-      "no painel da Lu."
+      "Anotado! Sai pra",
+      "entrega até",
+      "o meio-dia."
     ]
   },
   "quadro": {
-    "titulo": "OFERTAS DE HOJE",
+    "titulo": "OFERTA DO SÁBADO",
     "itens": [
       [
-        "Frango (kg)",
-        "R$ 12,90"
+        "Picanha (kg)",
+        "R$ 69,90"
       ],
       [
-        "Arroz 5 kg",
+        "Fraldinha (kg)",
+        "R$ 42,90"
+      ],
+      [
+        "Linguiça (kg)",
         "R$ 24,90"
       ],
       [
-        "Feijão 1 kg",
-        "R$ 7,49"
+        "Costela (kg)",
+        "R$ 29,90"
       ],
       [
-        "Banana (kg)",
-        "R$ 4,99"
-      ],
-      [
-        "Café 500 g",
-        "R$ 15,90"
+        "Frango (kg)",
+        "R$ 13,90"
       ]
     ]
   },
   "painel": {
-    "titulo": "Painel do Mercado",
+    "titulo": "Painel do Açougue",
     "conversas": [
       [
-        "Rita",
-        "Frango R$ 12,90? Entrega?",
+        "Carla",
+        "Churrasco p/ 10, entrega?",
         "#c7a5ff"
       ],
       [
-        "Marcos",
-        "Tem pão de queijo?",
+        "Beto",
+        "Tem cupim hoje?",
         "#ffb020"
       ],
       [
-        "Ana",
-        "Quero receber as ofertas",
+        "Lia",
+        "Abre domingo?",
         "#00d4ff"
       ],
       [
-        "Rita",
+        "Carla",
         "Pedido anotado pela IA",
         "#7ee081"
       ]
     ],
     "pedidos": [
       [
-        "Rita",
-        "Frango + arroz · entrega",
+        "Carla",
+        "Picanha + linguiça · entrega",
         "#7ee081"
       ],
       [
-        "Ana",
-        "Cesta da semana",
+        "Beto",
+        "2 kg de cupim · retira",
         "#ffb020"
       ]
     ],
     "rodape": "● atendente IA ligada"
   },
-  "gancho": "O ROBÔ MANDOU A OFERTA VELHA",
-  "comentario": "Quero isso no meu mercado!",
+  "gancho": "O ROBÔ DE APERTAR NÚMERO",
+  "comentario": "Quero isso no meu açougue!",
   "fim": {
-    "titulo": "Quer um robô desses vendendo no seu mercado?",
+    "titulo": "Quer um robô desses vendendo carne no seu açougue?",
     "extra": "NATAL: IMPLANTAÇÃO R$ 297 ATÉ 23/12",
     "sub": "Manda um oi no direct"
+  },
+  "looks": {
+    "sonia": {
+      "shirt": "#7a3a2a",
+      "hat": "hair",
+      "hair": "#3a2a20",
+      "skin": "#d9a27a",
+      "apron": "#f4f4f0"
+    }
   }
 };
