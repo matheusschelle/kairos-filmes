@@ -1,130 +1,126 @@
 import type { Nicho } from "./config";
 
-// GERADO por serie/gerar.py a partir de serie/roupas-estoque.json — editar o .json, não aqui.
+// GERADO por serie/gerar.py a partir de serie/supermercado-oferta.json — editar o .json, não aqui.
 export const NICHO: Nicho = {
-  "produto": "roupa",
-  "cor": "#e8604c",
-  "corClara": "#f6c0b4",
+  "produto": "mercado",
+  "cor": "#2e9e4f",
+  "corClara": "#9fd8ae",
   "canal": {
     "cor": "#075e54"
   },
   "moto": "ENTREGA",
-  "amigo": "loja",
+  "amigo": "mercado",
   "lojaA": {
-    "letreiro": "MODA DA NEIDE",
-    "placa": "MODA",
-    "chat": "Moda da Neide"
+    "letreiro": "MERCADINHO DA CIDA",
+    "placa": "OFERTAS",
+    "chat": "Mercadinho da Cida"
   },
   "lojaB": {
-    "letreiro": "LOJA DA MARI",
-    "neon": "da Mari",
-    "chat": "Loja da Mari"
+    "letreiro": "MERCADO DA LU",
+    "neon": "da Lu",
+    "chat": "Mercado da Lu"
   },
   "nomes": {
-    "sonia": "NEIDE",
-    "bia": "MARI",
-    "paula": "JÚLIA",
+    "sonia": "CIDA",
+    "bia": "LU",
+    "paula": "RITA",
     "robo": "ROBÔ PRONTO",
     "ia": "IA KAIROS"
   },
   "chat": {
     "perg": [
-      "Oi! O vestido azul",
-      "da vitrine",
-      "tem no M?"
+      "Oi! O frango tá",
+      "R$ 12,90 mesmo?",
+      "Vocês entregam?"
     ],
     "robo": [
-      "Temos todos",
-      "os tamanhos!"
+      "Tá sim!",
+      "Entrega grátis!"
     ],
     "ia": [
-      "O M acabou, mas",
-      "chega sexta! Quer",
-      "que eu separe um",
-      "e te avise?"
+      "Tá sim, até",
+      "sábado! E acima",
+      "de R$ 100 a",
+      "entrega é grátis."
     ],
     "cliente2": [
-      "Quero! Separa",
-      "pra mim!"
+      "Então manda 2 kg",
+      "e o arroz!"
     ],
     "ia2": [
-      "Separado! A Mari",
-      "te chama na",
-      "sexta."
+      "Anotado! Seu",
+      "pedido já está",
+      "no painel da Lu."
     ]
   },
   "quadro": {
-    "titulo": "NOVIDADES",
+    "titulo": "OFERTAS DE HOJE",
     "itens": [
       [
-        "Vestido azul",
-        "R$ 129"
+        "Frango (kg)",
+        "R$ 12,90"
       ],
       [
-        "Blusa de linho",
-        "R$ 89"
+        "Arroz 5 kg",
+        "R$ 24,90"
       ],
       [
-        "Calça jeans",
-        "R$ 149"
+        "Feijão 1 kg",
+        "R$ 7,49"
       ],
       [
-        "Saia midi",
-        "R$ 99"
+        "Banana (kg)",
+        "R$ 4,99"
       ],
       [
-        "Cropped",
-        "R$ 59"
+        "Café 500 g",
+        "R$ 15,90"
       ]
     ]
   },
   "painel": {
-    "titulo": "Painel da Loja",
+    "titulo": "Painel do Mercado",
     "conversas": [
       [
-        "Júlia",
-        "Vestido azul no M?",
+        "Rita",
+        "Frango R$ 12,90? Entrega?",
         "#c7a5ff"
       ],
       [
-        "Bia",
-        "Tem a blusa no P?",
+        "Marcos",
+        "Tem pão de queijo?",
         "#ffb020"
       ],
       [
-        "Lu",
-        "Vocês fazem troca?",
+        "Ana",
+        "Quero receber as ofertas",
         "#00d4ff"
       ],
       [
-        "Júlia",
-        "Reserva feita pela IA",
+        "Rita",
+        "Pedido anotado pela IA",
         "#7ee081"
       ]
     ],
     "pedidos": [
       [
-        "Júlia",
-        "Vestido azul M · chega sexta",
-        "#ffb020"
+        "Rita",
+        "Frango + arroz · entrega",
+        "#7ee081"
       ],
       [
-        "Bia",
-        "Blusa de linho P · retira",
-        "#7ee081"
+        "Ana",
+        "Cesta da semana",
+        "#ffb020"
       ]
-    ],
-    "rotulos": [
-      "CONVERSAS",
-      "RESERVAS E PEDIDOS"
     ],
     "rodape": "● atendente IA ligada"
   },
-  "gancho": "O ROBÔ VENDEU O QUE NÃO TINHA",
-  "comentario": "Quero isso na minha loja!",
+  "gancho": "O ROBÔ MANDOU A OFERTA VELHA",
+  "comentario": "Quero isso no meu mercado!",
   "fim": {
-    "titulo": "Quer um robô desses vendendo na sua loja?",
-    "extra": "DEMONSTRAÇÃO GRÁTIS NO SEU NEGÓCIO",
+    "titulo": "Quer um robô desses vendendo no seu mercado?",
+    "extra": "NATAL: IMPLANTAÇÃO R$ 297 ATÉ 23/12",
     "sub": "Manda um oi no direct"
   }
 };

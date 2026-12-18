@@ -13,7 +13,7 @@
   "lojaB": { "letreiro": "SORRISO DA NINA", "neon": "da Nina", "chat": "Sorriso da Nina" },
   "chat": {
     "perg": ["Oi! Vocês atendem", "o convênio da", "minha empresa?"],
-    "robo": ["Atendemos", "todos os convênios!"],
+    "robo": ["Atendemos todos", "os convênios!"],
     "ia": ["Esse a gente", "atende sim! Tem", "quinta às 9h ou", "às 14h. Qual?"],
     "cliente2": ["Quinta às 9h!"],
     "ia2": ["Agendado! A Dra.", "Nina já vê sua", "consulta no painel."]

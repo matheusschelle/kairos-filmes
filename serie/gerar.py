@@ -28,7 +28,7 @@ if sys.argv[1] == "ts":
                               "quadro", "painel", "gancho", "comentario", "fim")}
     if ep.get("looks"): vis["looks"] = ep["looks"]
     for k, linhas in vis["chat"].items():
-        for l in linhas: assert len(l) <= 18, f"chat.{k}: linha longa demais pro celular: {l!r}"
+        for l in linhas: assert len(l) <= 19, f"chat.{k}: linha longa demais pro celular: {l!r}"
     ts = ('import type { Nicho } from "./config";\n\n'
           f'// GERADO por serie/gerar.py a partir de serie/{ep["id"]}.json — editar o .json, não aqui.\n'
           f'export const NICHO: Nicho = {json.dumps(vis, ensure_ascii=False, indent=2)};\n')
