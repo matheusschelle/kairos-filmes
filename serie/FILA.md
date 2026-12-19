@@ -28,3 +28,17 @@ Cartão final: até 23/12 "NATAL: IMPLANTAÇÃO R$ 297 ATÉ 23/12"; depois "DEMO
 | 11 | Instagram | comentário "quanto custa?": robô manda "chama no direct" e some; IA responde no direct com o preço cadastrado | |
 | 12 | pet shop | robô agenda banho sem saber o porte; IA pergunta o porte, dá o preço certo e agenda | |
 | 13 | tráfego pago | precisa de outro formato (o dono e o anúncio, não cliente no WhatsApp): agente que acompanha o anúncio e avisa o dono | molde novo |
+
+## Fábrica contínua (18/12/2026, noite)
+
+Matheus: "nunca para de fazer filme... vai colocando os vídeos no workflow" e "faz uma imagem de capa para cada vídeo".
+
+- Roteiros novos entram em `/root/kairos-videos-diarios/fabrica/roteiros/NN_<id>.json` (mesmo formato de `serie/*.json`,
+  mais `legenda`, `story` e `capa: {tag, titulo, segundo?}`). O pm2 `fabrica-filmes` (fabrica.py) faz vozes, voz clonada
+  e montagem; o `fabrica_render.sh` (PC com gh) renderiza aqui, junta na VPS, faz a capa e põe na `fila-filmes`.
+- Postagem: cron 12h e 19h (`postar_fila.sh`), Reel com `cover_url` = capa.jpg; stories em seguida.
+- Painel Elf → Prospecção → aba Filmes: produção, fila com capa e horário previsto, Reels já postados.
+- Cartão final dos episódios novos: "DEMONSTRAÇÃO GRÁTIS NO SEU NEGÓCIO" (não depende do Natal).
+
+Na fábrica: 05 clínica médica (horário ocupado), 06 nutricionista (dieta pronta), 07 advocacia (promessa de vitória),
+08 contabilidade (só o RG), 09 Shopee (só agradeceu), 10 Mercado Livre (ignorou o defeito), 11 Instagram (não disse o preço).

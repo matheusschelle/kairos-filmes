@@ -1,53 +1,155 @@
 {
-  "id": "roupas-estoque",
-  "nicho": "loja de roupas",
-  "produto": "roupa",
-  "cor": "#e8604c",
-  "corClara": "#f6c0b4",
-  "canal": { "cor": "#075e54" },
-  "moto": "ENTREGA",
-  "amigo": "loja",
-  "nomes": { "sonia": "NEIDE", "bia": "MARI", "paula": "JÚLIA", "robo": "ROBÔ PRONTO", "ia": "IA KAIROS" },
-  "lojaA": { "letreiro": "MODA DA NEIDE", "placa": "MODA", "chat": "Moda da Neide" },
-  "lojaB": { "letreiro": "LOJA DA MARI", "neon": "da Mari", "chat": "Loja da Mari" },
-  "chat": {
-    "perg": ["Oi! O vestido azul", "da vitrine", "tem no M?"],
-    "robo": ["Temos todos", "os tamanhos!"],
-    "ia": ["O M acabou, mas", "chega sexta! Quer", "que eu separe um", "e te avise?"],
-    "cliente2": ["Quero! Separa", "pra mim!"],
-    "ia2": ["Separado! A Mari", "te chama na", "sexta."]
-  },
-  "quadro": { "titulo": "NOVIDADES", "itens": [["Vestido azul", "R$ 129"], ["Blusa de linho", "R$ 89"], ["Calça jeans", "R$ 149"], ["Saia midi", "R$ 99"], ["Cropped", "R$ 59"]] },
-  "painel": {
-    "titulo": "Painel da Loja",
-    "conversas": [["Júlia", "Vestido azul no M?", "#c7a5ff"], ["Bia", "Tem a blusa no P?", "#ffb020"], ["Lu", "Vocês fazem troca?", "#00d4ff"], ["Júlia", "Reserva feita pela IA", "#7ee081"]],
-    "pedidos": [["Júlia", "Vestido azul M · chega sexta", "#ffb020"], ["Bia", "Blusa de linho P · retira", "#7ee081"]],
-    "rotulos": ["CONVERSAS", "RESERVAS E PEDIDOS"],
-    "rodape": "● atendente IA ligada"
-  },
-  "gancho": "O ROBÔ VENDEU O QUE NÃO TINHA",
-  "comentario": "Quero isso na minha loja!",
-  "fim": { "titulo": "Quer um robô desses vendendo na sua loja?", "extra": "DEMONSTRAÇÃO GRÁTIS NO SEU NEGÓCIO", "sub": "Manda um oi no direct" },
-  "falas": [
-    "Dia de pagamento. Duas lojas de roupa na mesma rua.",
-    "Meu robô responde tudo, Mari. E vende sozinho!",
-    "O meu vende o que tem no estoque. E me avisa o resto.",
-    "Oi! Aquele vestido azul da vitrine tem no M?",
-    "Temos todos os tamanhos!",
-    "Só que o M tinha acabado na semana passada.",
-    "No M? Acabou, menina! Só sobrou o G!",
-    "Mas o robô de vocês disse que tinha!",
-    "E a Júlia saiu de mão vazia.",
-    "Na Loja da Mari, a inteligência artificial olha o estoque que a Mari cadastra antes de responder.",
-    "Vendeu, eu tiro do estoque. Chegou peça, ela avisa quem pediu.",
-    "Oi! Aquele vestido azul da vitrine tem no M?",
-    "O M acabou, mas chega sexta! Quer que eu separe um pra você e te avise?",
-    "Quero! Separa pra mim!",
-    "Separado! A Mari já vê sua reserva no painel e te chama na sexta.",
-    "Tá tudo aqui no painel. A reserva, o tamanho e o dia que chega.",
-    "Mari, meu robô prometeu um vestido que eu não tinha!",
-    "Robô pronto fala sim pra tudo. A minha IA olha o estoque.",
-    "Estoque certo, cliente avisada, venda feita. Isso é IA sob medida."
+ "id": "roupas-estoque",
+ "nicho": "loja de roupas",
+ "produto": "roupa",
+ "cor": "#e8604c",
+ "corClara": "#f6c0b4",
+ "canal": {
+  "cor": "#075e54"
+ },
+ "moto": "ENTREGA",
+ "amigo": "loja",
+ "nomes": {
+  "sonia": "NEIDE",
+  "bia": "MARI",
+  "paula": "JÚLIA",
+  "robo": "ROBÔ PRONTO",
+  "ia": "IA KAIROS"
+ },
+ "lojaA": {
+  "letreiro": "MODA DA NEIDE",
+  "placa": "MODA",
+  "chat": "Moda da Neide"
+ },
+ "lojaB": {
+  "letreiro": "LOJA DA MARI",
+  "neon": "da Mari",
+  "chat": "Loja da Mari"
+ },
+ "chat": {
+  "perg": [
+   "Oi! O vestido azul",
+   "da vitrine",
+   "tem no M?"
   ],
-  "legenda": ""
+  "robo": [
+   "Temos todos",
+   "os tamanhos!"
+  ],
+  "ia": [
+   "O M acabou, mas",
+   "chega sexta! Quer",
+   "que eu separe um",
+   "e te avise?"
+  ],
+  "cliente2": [
+   "Quero! Separa",
+   "pra mim!"
+  ],
+  "ia2": [
+   "Separado! A Mari",
+   "te chama na",
+   "sexta."
+  ]
+ },
+ "quadro": {
+  "titulo": "NOVIDADES",
+  "itens": [
+   [
+    "Vestido azul",
+    "R$ 129"
+   ],
+   [
+    "Blusa de linho",
+    "R$ 89"
+   ],
+   [
+    "Calça jeans",
+    "R$ 149"
+   ],
+   [
+    "Saia midi",
+    "R$ 99"
+   ],
+   [
+    "Cropped",
+    "R$ 59"
+   ]
+  ]
+ },
+ "painel": {
+  "titulo": "Painel da Loja",
+  "conversas": [
+   [
+    "Júlia",
+    "Vestido azul no M?",
+    "#c7a5ff"
+   ],
+   [
+    "Bia",
+    "Tem a blusa no P?",
+    "#ffb020"
+   ],
+   [
+    "Lu",
+    "Vocês fazem troca?",
+    "#00d4ff"
+   ],
+   [
+    "Júlia",
+    "Reserva feita pela IA",
+    "#7ee081"
+   ]
+  ],
+  "pedidos": [
+   [
+    "Júlia",
+    "Vestido azul M · chega sexta",
+    "#ffb020"
+   ],
+   [
+    "Bia",
+    "Blusa de linho P · retira",
+    "#7ee081"
+   ]
+  ],
+  "rotulos": [
+   "CONVERSAS",
+   "RESERVAS E PEDIDOS"
+  ],
+  "rodape": "● atendente IA ligada"
+ },
+ "gancho": "O ROBÔ VENDEU O QUE NÃO TINHA",
+ "comentario": "Quero isso na minha loja!",
+ "fim": {
+  "titulo": "Quer um robô desses vendendo na sua loja?",
+  "extra": "DEMONSTRAÇÃO GRÁTIS NO SEU NEGÓCIO",
+  "sub": "Manda um oi no direct"
+ },
+ "falas": [
+  "Dia de pagamento. Duas lojas de roupa na mesma rua.",
+  "Meu robô responde tudo, Mari. E vende sozinho!",
+  "O meu vende o que tem no estoque. E me avisa o resto.",
+  "Oi! Aquele vestido azul da vitrine tem no M?",
+  "Temos todos os tamanhos!",
+  "Só que o M tinha acabado na semana passada.",
+  "No M? Acabou, menina! Só sobrou o G!",
+  "Mas o robô de vocês disse que tinha!",
+  "E a Júlia saiu de mão vazia.",
+  "Na Loja da Mari, a inteligência artificial olha o estoque que a Mari cadastra antes de responder.",
+  "Vendeu, eu tiro do estoque. Chegou peça, ela avisa quem pediu.",
+  "Oi! Aquele vestido azul da vitrine tem no M?",
+  "O M acabou, mas chega sexta! Quer que eu separe um pra você e te avise?",
+  "Quero! Separa pra mim!",
+  "Separado! A Mari já vê sua reserva no painel e te chama na sexta.",
+  "Tá tudo aqui no painel. A reserva, o tamanho e o dia que chega.",
+  "Mari, meu robô prometeu um vestido que eu não tinha!",
+  "Robô pronto fala sim pra tudo. A minha IA olha o estoque.",
+  "Estoque certo, cliente avisada, venda feita. Isso é IA sob medida."
+ ],
+ "legenda": "",
+ "capa": {
+  "tag": "Loja de roupas",
+  "titulo": "O robô vendeu o tamanho que não tinha"
+ }
 }
