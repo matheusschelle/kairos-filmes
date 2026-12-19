@@ -1,130 +1,137 @@
 import type { Nicho } from "./config";
 
-// GERADO por serie/gerar.py a partir de serie/roupas-estoque.json — editar o .json, não aqui.
+// GERADO por serie/gerar.py a partir de serie/odonto-convenio.json — editar o .json, não aqui.
 export const NICHO: Nicho = {
-  "produto": "roupa",
-  "cor": "#e8604c",
-  "corClara": "#f6c0b4",
+  "produto": "dente",
+  "cor": "#2f8fd8",
+  "corClara": "#a8d4f4",
   "canal": {
     "cor": "#075e54"
   },
-  "moto": "ENTREGA",
-  "amigo": "loja",
+  "moto": "DELIVERY",
+  "amigo": "consultório",
   "lojaA": {
-    "letreiro": "MODA DA NEIDE",
-    "placa": "MODA",
-    "chat": "Moda da Neide"
+    "letreiro": "ODONTO VERA",
+    "placa": "DENTISTA",
+    "chat": "Odonto Vera"
   },
   "lojaB": {
-    "letreiro": "LOJA DA MARI",
-    "neon": "da Mari",
-    "chat": "Loja da Mari"
+    "letreiro": "SORRISO DA NINA",
+    "neon": "da Nina",
+    "chat": "Sorriso da Nina"
   },
   "nomes": {
-    "sonia": "NEIDE",
-    "bia": "MARI",
-    "paula": "JÚLIA",
+    "sonia": "DRA. VERA",
+    "bia": "DRA. NINA",
+    "paula": "SANDRA",
     "robo": "ROBÔ PRONTO",
     "ia": "IA KAIROS"
   },
   "chat": {
     "perg": [
-      "Oi! O vestido azul",
-      "da vitrine",
-      "tem no M?"
+      "Oi! Vocês atendem",
+      "o convênio da",
+      "minha empresa?"
     ],
     "robo": [
-      "Temos todos",
-      "os tamanhos!"
+      "Atendemos todos",
+      "os convênios!"
     ],
     "ia": [
-      "O M acabou, mas",
-      "chega sexta! Quer",
-      "que eu separe um",
-      "e te avise?"
+      "Esse a gente",
+      "atende sim! Tem",
+      "quinta às 9h ou",
+      "às 14h. Qual?"
     ],
     "cliente2": [
-      "Quero! Separa",
-      "pra mim!"
+      "Quinta às 9h!"
     ],
     "ia2": [
-      "Separado! A Mari",
-      "te chama na",
-      "sexta."
+      "Agendado! A Dra.",
+      "Nina já vê sua",
+      "consulta no painel."
     ]
   },
   "quadro": {
-    "titulo": "NOVIDADES",
+    "titulo": "ATENDIMENTO",
     "itens": [
       [
-        "Vestido azul",
-        "R$ 129"
+        "Avaliação",
+        "seg a sex"
       ],
       [
-        "Blusa de linho",
-        "R$ 89"
+        "Limpeza",
+        "seg a sex"
       ],
       [
-        "Calça jeans",
-        "R$ 149"
+        "Clareamento",
+        "ter e qui"
       ],
       [
-        "Saia midi",
-        "R$ 99"
+        "Aparelho",
+        "quarta"
       ],
       [
-        "Cropped",
-        "R$ 59"
+        "Urgência",
+        "todo dia"
       ]
     ]
   },
   "painel": {
-    "titulo": "Painel da Loja",
+    "titulo": "Painel do Consultório",
     "conversas": [
       [
-        "Júlia",
-        "Vestido azul no M?",
+        "Sandra",
+        "Atende meu convênio?",
         "#c7a5ff"
       ],
       [
-        "Bia",
-        "Tem a blusa no P?",
+        "Léo",
+        "Tem horário sábado?",
         "#ffb020"
       ],
       [
-        "Lu",
-        "Vocês fazem troca?",
-        "#00d4ff"
+        "Rosa",
+        "Dor forte: chamou a recepção",
+        "#ff5c7a"
       ],
       [
-        "Júlia",
-        "Reserva feita pela IA",
+        "Sandra",
+        "Agendada pela IA",
         "#7ee081"
       ]
     ],
     "pedidos": [
       [
-        "Júlia",
-        "Vestido azul M · chega sexta",
-        "#ffb020"
+        "Sandra",
+        "Limpeza · quinta 9h",
+        "#7ee081"
       ],
       [
-        "Bia",
-        "Blusa de linho P · retira",
-        "#7ee081"
+        "Léo",
+        "Avaliação · sexta 16h",
+        "#ffb020"
       ]
     ],
     "rotulos": [
       "CONVERSAS",
-      "RESERVAS E PEDIDOS"
+      "AGENDA"
     ],
     "rodape": "● atendente IA ligada"
   },
-  "gancho": "O ROBÔ VENDEU O QUE NÃO TINHA",
-  "comentario": "Quero isso na minha loja!",
+  "gancho": "O ROBÔ ACEITOU QUALQUER CONVÊNIO",
+  "comentario": "Quero isso no meu consultório!",
   "fim": {
-    "titulo": "Quer um robô desses vendendo na sua loja?",
+    "titulo": "Quer um robô desses agendando no seu consultório?",
     "extra": "DEMONSTRAÇÃO GRÁTIS NO SEU NEGÓCIO",
     "sub": "Manda um oi no direct"
+  },
+  "looks": {
+    "sonia": {
+      "apron": "#ffffff"
+    },
+    "bia": {
+      "apron": "#ffffff"
+    }
   }
 };
